@@ -1,0 +1,18 @@
+*{box-sizing:border-box;font-family:Arial,sans-serif}
+body{margin:0;background:#0f1115;color:#e8e8e8}
+header{padding:16px 20px;background:#151824;position:sticky;top:0}
+nav a{color:#e8e8e8;text-decoration:none;margin-right:14px;opacity:.9}
+nav a:hover{opacity:1;text-decoration:underline}
+.container{max-width:980px;margin:20px auto;padding:0 16px}
+.kart{background:#151824;border:1px solid #232840;border-radius:14px;padding:16px;margin-bottom:16px}
+h1,h2{margin:8px 0 14px}
+label{display:block;margin:10px 0 6px;color:#bfc7ff}
+input,select,button{width:100%;padding:10px 12px;border-radius:10px;border:1px solid #2b3152;background:#0f1115;color:#e8e8e8}
+button{cursor:pointer;background:#2b6cff;border:none;margin-top:12px}
+button:hover{background:#1f57d6}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.not{font-size:13px;opacity:.85;line-height:1.4}
+hr{border:0;height:1px;background:#232840;margin:14px 0}
+table{width:100%;border-collapse:collapse}
+th,td{padding:10px;border-bottom:1px solid #232840;text-align:left}
+.rozet{display:inline-block;padding:4px 10px;border-radius:999px;background:#232840}

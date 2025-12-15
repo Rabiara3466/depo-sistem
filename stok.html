@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Depo Stokları</title>
+  <link rel="stylesheet" href="stil.css"/>
+</head>
+<body>
+<header>
+  <nav>
+    <a href="index.html">Ana Sayfa</a>
+    <a href="malzemeler.html">Malzemeler</a>
+    <a href="stok.html">Stok</a>
+    <a href="giris-cikis.html">Giriş/Çıkış</a>
+    <a href="transfer.html">Transfer</a>
+  </nav>
+</header>
+
+<div class="container">
+  <div class="kart">
+    <h1>Depo Stokları</h1>
+    <p class="not">
+      Bu ekran şimdilik örnek tablo gösterir. Veritabanından canlı çekmek için küçük bir köprü (API) gerekir.
+      Veritabanında stokları görmek için: <b>vw_DepoStoklari</b>
+    </p>
+
+    <div class="grid">
+      <form action="#" method="get">
+        <label>Depo Seç</label>
+        <select name="depoId">
+          <option value="1">Depo A</option>
+          <option value="2">Depo B</option>
+        </select>
+        <button type="submit">Stokları Getir</button>
+      </form>
+
+      <div class="kart">
+        <h2>SQL Örnek</h2>
+        <p class="not">
+          SSMS’de çalıştır:<br/>
+          <code>SELECT * FROM vw_DepoStoklari WHERE DepoAdi = 'Depo A';</code>
+        </p>
+      </div>
+    </div>
+
+    <hr/>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Stok Kodu</th>
+          <th>Malzeme</th>
+          <th>Depo</th>
+          <th>Miktar</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>KLV-001</td>
+          <td>Klavye</td>
+          <td>Depo A</td>
+          <td>10</td>
+        </tr>
+        <tr>
+          <td>KLV-001</td>
+          <td>Klavye</td>
+          <td>Depo B</td>
+          <td>0</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+</body>
+</html>

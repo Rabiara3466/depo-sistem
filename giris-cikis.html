@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Stok Giriş / Çıkış</title>
+  <link rel="stylesheet" href="stil.css"/>
+</head>
+<body>
+<header>
+  <nav>
+    <a href="index.html">Ana Sayfa</a>
+    <a href="malzemeler.html">Malzemeler</a>
+    <a href="stok.html">Stok</a>
+    <a href="giris-cikis.html">Giriş/Çıkış</a>
+    <a href="transfer.html">Transfer</a>
+  </nav>
+</header>
+
+<div class="container">
+  <div class="kart">
+    <h1>Stok Giriş / Çıkış</h1>
+
+    <form action="/api/giris-cikis" method="post">
+      <label>İşlem Tipi</label>
+      <select name="hareketTipi" required>
+        <option value="GIRIS">Giriş</option>
+        <option value="CIKIS">Çıkış</option>
+      </select>
+
+      <label>Depo</label>
+      <select name="depoId" required>
+        <option value="1">Depo A</option>
+        <option value="2">Depo B</option>
+      </select>
+
+      <label>Stok Kodu</label>
+      <input name="stokKodu" placeholder="KLV-001" required />
+
+      <label>Miktar</label>
+      <input name="miktar" type="number" min="1" required />
+
+      <label>Açıklama</label>
+      <input name="aciklama" placeholder="Örn: satın alma / tüketim" />
+
+      <button type="submit">Uygula</button>
+    </form>
+
+    <hr/>
+    <p class="not">
+      Veritabanında karşılığı: <b>sp_StokHareketEkle</b> (Giriş / Çıkış)
+    </p>
+  </div>
+</div>
+</body>
+</html>
